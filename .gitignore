@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments and caches
+.venv/
+.venv-*/
+venv/
+.cache/
+.uv-cache/
+.uv-python/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Generated profiling outputs
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+
+# Local and sensitive files
+.env
+.env.*
+.DS_Store
+.vscode/

@@ -1,0 +1,112 @@
+{
+  "method": "AdaptQuant-inspired FP4/FP6 mixed precision",
+  "reference_model": "meta-llama/Llama-3.1-8B",
+  "dataset": "wikitext-2-raw-v1",
+  "dataset_split": "train",
+  "sequence_length": 2048,
+  "target_mean_bits": 5.29,
+  "activation_mean_bits": 5.538323653371711,
+  "weight_mean_bits": 5.0435303908128,
+  "weight_slack_db": 0.5563313248121915,
+  "formats": [
+    "mxfp4",
+    "mxfp6"
+  ],
+  "tile_shape": [
+    16,
+    32
+  ],
+  "projections": {
+    "q_proj": {
+      "activation": {
+        "t1": 2.18,
+        "t2": "CAP",
+        "mean_effective_bits": 5.568756103515625
+      },
+      "weight": {
+        "t1": 1.8800000000000001,
+        "t2": "CAP",
+        "mean_effective_bits": 5.020160675048828,
+        "max_layer_error_to_nvfp4": 1.0982366041272507
+      }
+    },
+    "k_proj": {
+      "activation": {
+        "t1": 2.06,
+        "t2": "CAP",
+        "mean_effective_bits": 5.705570220947266
+      },
+      "weight": {
+        "t1": 1.8800000000000001,
+        "t2": "CAP",
+        "mean_effective_bits": 5.124092102050781,
+        "max_layer_error_to_nvfp4": 1.1152708752892162
+      }
+    },
+    "v_proj": {
+      "activation": {
+        "t1": 2.2600000000000002,
+        "t2": "CAP",
+        "mean_effective_bits": 5.474346160888672
+      },
+      "weight": {
+        "t1": 1.84,
+        "t2": "CAP",
+        "mean_effective_bits": 4.9033203125,
+        "max_layer_error_to_nvfp4": 1.1290984732662175
+      }
+    },
+    "o_proj": {
+      "activation": {
+        "t1": 2.2800000000000002,
+        "t2": "CAP",
+        "mean_effective_bits": 5.48248291015625
+      },
+      "weight": {
+        "t1": 1.8,
+        "t2": "CAP",
+        "mean_effective_bits": 4.956174850463867,
+        "max_layer_error_to_nvfp4": 1.1275595097877547
+      }
+    },
+    "gate_proj": {
+      "activation": {
+        "t1": 1.8,
+        "t2": "CAP",
+        "mean_effective_bits": 5.407814025878906
+      },
+      "weight": {
+        "t1": 1.84,
+        "t2": "CAP",
+        "mean_effective_bits": 5.248895917619977,
+        "max_layer_error_to_nvfp4": 1.0923864491135682
+      }
+    },
+    "up_proj": {
+      "activation": {
+        "t1": 1.8,
+        "t2": "CAP",
+        "mean_effective_bits": 5.407814025878906
+      },
+      "weight": {
+        "t1": 1.78,
+        "t2": "CAP",
+        "mean_effective_bits": 4.986855098179409,
+        "max_layer_error_to_nvfp4": 1.094167074018932
+      }
+    },
+    "down_proj": {
+      "activation": {
+        "t1": 2.54,
+        "t2": "CAP",
+        "mean_effective_bits": 5.590654645647321
+      },
+      "weight": {
+        "t1": 1.8,
+        "t2": "CAP",
+        "mean_effective_bits": 4.930736541748047,
+        "max_layer_error_to_nvfp4": 1.122994463679677
+      }
+    }
+  }
+}

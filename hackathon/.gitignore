@@ -1,0 +1,21 @@
+# Ignore everything by default
+/*
+
+# Keep project documentation
+!/README.md
+!/.gitignore
+
+# Keep only the final submission directory
+!/final_submission/
+
+/final_submission/*
+!/final_submission/compress.py
+!/final_submission/assets.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+.venv-*/
